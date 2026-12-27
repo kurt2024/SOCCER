@@ -1,0 +1,18 @@
+{
+  "name": "3D Futbol Pro — Yeni Nesil Sürüm",
+  "short_name": "3D Futbol Pr",
+  "id": "com.kurt27.app_3d_futbol_pro__yeajq9l",
+  "version": "1.4.0",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#090d16",
+  "theme_color": "#06b6d4",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

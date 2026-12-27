@@ -1,0 +1,10 @@
+{
+  "id": "com.kurt27.app_3d_futbol_pro__yeajq9l",
+  "version": "1.4.0",
+  "vendor": "Kurt27 Studio",
+  "type": "web",
+  "main": "index.html",
+  "title": "3D Futbol Pro — Yeni Nesil Sürüm",
+  "icon": "icon.png",
+  "largeIcon": "largeIcon.png"
+}
